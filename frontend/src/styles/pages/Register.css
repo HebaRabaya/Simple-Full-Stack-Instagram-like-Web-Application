@@ -1,0 +1,141 @@
+/* Register.css */
+.register-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-primary);
+  padding: 20px;
+}
+
+.register-card {
+  width: 100%;
+  max-width: 380px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-lg);
+  padding: 40px;
+  box-shadow: var(--shadow-medium);
+}
+
+.logo-large {
+  font-size: 48px;
+  margin-bottom: 20px;
+  display: block;
+  text-align: center;
+  background: var(--gradient-primary);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.signup-text {
+  color: var(--text-secondary);
+  font-size: 16px;
+  text-align: center;
+  margin: 15px 0 25px;
+  line-height: 1.5;
+  padding: 0 10px;
+}
+
+.register-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.register-input {
+  width: 100%;
+  padding: 14px 20px;
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-md);
+  background: var(--bg-input);
+  font-size: 15px;
+  transition: all var(--transition-fast);
+  font-family: inherit;
+}
+
+.register-input:focus {
+  outline: none;
+  border-color: var(--insta-pink-medium);
+  box-shadow: 0 0 0 3px rgba(255, 107, 157, 0.1);
+  background: white;
+}
+
+.register-btn {
+  margin-top: 10px;
+  padding: 14px;
+  background: var(--btn-primary);
+  color: white;
+  border: none;
+  border-radius: var(--radius-md);
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+  transition: all var(--transition-medium);
+  position: relative;
+  overflow: hidden;
+}
+
+.register-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-medium);
+  opacity: 0.95;
+}
+
+.terms {
+  color: var(--text-secondary);
+  font-size: 12px;
+  line-height: 1.5;
+  margin: 20px 0;
+  text-align: center;
+  padding: 0 10px;
+}
+
+.terms a {
+  color: var(--text-accent);
+  font-weight: 600;
+  text-decoration: none;
+  transition: color var(--transition-fast);
+}
+
+.terms a:hover {
+  color: var(--insta-pink-dark);
+  text-decoration: underline;
+}
+
+.login-link-box {
+  margin-top: 20px;
+  padding: 20px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-md);
+  text-align: center;
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+.login-link {
+  color: var(--text-accent);
+  font-weight: 600;
+  text-decoration: none;
+  transition: all var(--transition-fast);
+}
+
+.login-link:hover {
+  text-decoration: underline;
+  transform: translateX(2px);
+}
+
+.register-error {
+  background: rgba(255, 107, 157, 0.1);
+  border: 1px solid var(--border-medium);
+  color: var(--btn-danger);
+  padding: 12px 16px;
+  border-radius: var(--radius-md);
+  margin-bottom: 15px;
+  font-size: 14px;
+  text-align: center;
+  border-left: 4px solid var(--btn-danger);
+}

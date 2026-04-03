@@ -1,0 +1,195 @@
+/* AddPost.css */
+.add-post-container {
+  background: var(--bg-card);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-lg);
+  margin-bottom: 24px;
+  overflow: hidden; /* يمنع العناصر الداخلية من الخروج من الصندوق */
+  box-shadow: var(--shadow-soft);
+  transition: all var(--transition-medium);
+}
+
+.add-post-container:hover {
+  box-shadow: var(--shadow-medium);
+  border-color: var(--border-medium);
+}
+
+.add-post-header {
+  padding: 20px;
+  border-bottom: 1px solid var(--border-light);
+  background: var(--gradient-primary);
+  background-clip: text;
+  /*-webkit-background-clip: text;*/
+  color: transparent;
+}
+
+.add-post-header h3 {
+  font-size: 18px;
+  font-weight: 600;
+  text-align: center;
+  margin: 0;
+}
+
+.add-post-body {
+  padding: 24px;
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap; /* إذا صغر العرض، العناصر تنتقل للسطر التالي */
+}
+/*
+@media (min-width: 768px) {
+  .add-post-body {
+    flex-wrap: nowrap;
+  }
+}
+*/
+.upload-section {
+  flex: 1; /* يأخذ مساحة متساوية مع القسم الآخر */
+  min-width: 200px;
+}
+
+.upload-label {
+  display: block;
+  cursor: pointer;
+  border: 2px dashed var(--border-light);
+  border-radius: var(--radius-lg);
+  padding: 40px 20px;
+  text-align: center;
+  transition: all var(--transition-medium);
+  height: 100%;
+  min-height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.upload-label:hover {
+  border-color: var(--insta-pink-medium);
+  background: var(--bg-hover);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-soft);
+}
+
+.upload-placeholder {
+  color: var(--text-secondary);
+  display: flex;
+  flex-direction: column; /* ترتيب عمودياً */
+  align-items: center;
+  gap: 12px;
+}
+
+.upload-placeholder i {
+  font-size: 48px;
+  color: var(--insta-pink-medium);
+  transition: transform var(--transition-fast);
+}
+
+.upload-label:hover .upload-placeholder i {
+  transform: scale(1.1) rotate(15deg); /* تكبير + دوران خفيف */
+}
+
+.upload-placeholder p {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.image-preview {
+  width: 100%;
+  max-height: 300px;
+  object-fit: cover; /* ملء الصندوق بدون تشويه الصورة */
+  border-radius: var(--radius-md);
+  transition: transform var(--transition-slow);
+  box-shadow: var(--shadow-soft);
+}
+
+.image-preview:hover {
+  transform: scale(1.02);
+}
+
+.file-input {
+  display: none;
+}
+
+.caption-section {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  min-width: 250px;
+}
+
+.caption-input {
+  width: 100%;
+  padding: 16px;
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-lg);
+  background: var(--bg-input);
+  resize: vertical; /* يمكن تغيير ارتفاعه فقط */
+  font-size: 14px;
+  min-height: 150px;
+  font-family: inherit;
+  transition: all var(--transition-fast);
+  border-left: 4px solid transparent; /* شريط جانبي شفاف */
+}
+
+.caption-input:focus {
+  outline: none;
+  border-color: var(--insta-pink-medium);
+  background: white;
+  box-shadow: 0 0 0 3px rgba(255, 107, 157, 0.1);
+  border-left: 4px solid var(--insta-pink-medium);
+}
+
+.caption-input::placeholder {
+  color: var(--text-light);
+}
+
+.share-btn {
+  background: var(--btn-primary);
+  color: white;
+  border: none;
+  padding: 14px 24px;
+  border-radius: var(--radius-full);
+  font-weight: 600;
+  cursor: pointer;
+  transition: all var(--transition-medium);
+  font-size: 15px;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.share-btn::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.2),
+    transparent
+  );
+  transition: left 0.5s ease;
+}
+
+.share-btn:hover:not(:disabled)::before {
+  left: 100%;
+}
+
+.share-btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-medium);
+}
+
+.share-btn:disabled {
+  opacity: 0.6; /* خفض الشفافية */
+  cursor: not-allowed;
+  background: var(--border-light);
+  color: var(--text-secondary);
+}

@@ -1,0 +1,18 @@
+# React
+node_modules
+dist
+.env
+
+# .NET
+bin/
+obj/
+
+# VS Code
+.vs/
+.vscode/
+
+# system
+*.exe
+*.zip
+*.pdf
+.DS_Store

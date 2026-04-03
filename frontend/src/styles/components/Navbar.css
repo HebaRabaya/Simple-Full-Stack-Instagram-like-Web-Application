@@ -1,0 +1,138 @@
+/* Navbar.css */
+.navbar-instagram {
+  background: var(--bg-card);
+  border-bottom: 1px solid var(--border-light);
+  position: sticky; /* يبقى مثبت فوق عند التمرير */
+  top: 0;
+  z-index: 1000;
+  backdrop-filter: blur(10px); /* خلفية ضبابية شوية */
+  box-shadow: var(--shadow-soft);
+}
+
+.nav-container {
+  max-width: 975px;
+  margin: 0 auto;
+  padding: 0 20px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nav-logo {
+  display: flex;
+  align-items: center;
+  text-decoration: none; /* إزالة الخط السفلي */
+  color: var(--text-primary);
+  font-size: 22px;
+  gap: 8px;
+  transition: transform var(--transition-fast);
+}
+
+.nav-logo:hover {
+  transform: scale(1.05);
+}
+
+.logo-text {
+  font-family: "Cookie", cursive;
+  font-size: 28px;
+  margin-top: 5px;
+  background: var(--gradient-primary);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.nav-search {
+  position: relative;
+  width: 215px;
+}
+
+.nav-search i {
+  position: absolute;
+  left: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--text-secondary);
+  font-size: 12px;
+  transition: color var(--transition-fast);
+}
+
+.search-input {
+  width: 100%;
+  padding: 8px 8px 8px 28px;
+  background: var(--bg-input);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-full);
+  font-size: 14px;
+  text-align: center;
+  transition: all var(--transition-fast);
+}
+
+.search-input:focus {
+  text-align: left;
+  outline: none;
+  border-color: var(--insta-pink-medium);
+  box-shadow: 0 0 0 2px rgba(255, 107, 157, 0.1);
+  width: 250px;
+}
+
+.search-input:focus + i {
+  color: var(--insta-pink-medium);
+}
+
+.nav-icons {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+.nav-icon {
+  color: var(--text-primary);
+  font-size: 20px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+}
+
+.nav-icon:hover {
+  color: var(--text-accent);
+  background: var(--bg-hover);
+  transform: translateY(-2px);
+}
+
+.profile-pic-small {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  object-fit: cover; /* قص الصورة لتناسب الإطار */
+  border: 2px solid var(--border-light);
+  transition: border-color var(--transition-fast);
+}
+
+.nav-icon:hover .profile-pic-small {
+  border-color: var(--insta-pink-medium);
+}
+
+.logout-btn {
+  background: none;
+  border: none;
+  font-size: 18px;
+  color: var(--text-primary);
+  cursor: pointer;
+  padding: 6px;
+  border-radius: 50%;
+  transition: all var(--transition-fast);
+}
+
+.logout-btn:hover {
+  background: var(--bg-hover);
+  color: var(--btn-danger);
+  transform: rotate(90deg);
+}

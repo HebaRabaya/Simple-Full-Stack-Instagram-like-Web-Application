@@ -1,0 +1,55 @@
+/* Comment.css */
+.comment-box {
+  display: flex;
+  gap: 12px;
+  padding: 16px;
+  border-top: 1px solid var(--border-light);
+  background: var(--bg-input);
+  border-radius: 0 0 var(--radius-lg) var(--radius-lg);
+}
+
+.comment-box input {
+  flex: 1;
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-full);
+  outline: none;
+  font-size: 14px;
+  padding: 12px 20px;
+  background: white;
+  transition: all var(--transition-fast);
+  font-family: inherit;
+}
+
+.comment-box input:focus {
+  border-color: var(--insta-pink-medium);
+  box-shadow: 0 0 0 3px rgba(255, 107, 157, 0.1);
+}
+
+.comment-box input::placeholder {
+  color: var(--text-light);
+}
+
+.comment-box button {
+  background: var(--btn-primary);
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: var(--radius-full);
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all var(--transition-medium);
+  min-width: 80px;
+}
+
+.comment-box button:not(:disabled):hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-soft);
+}
+
+.comment-box button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  background: var(--border-light);
+  color: var(--text-secondary);
+}

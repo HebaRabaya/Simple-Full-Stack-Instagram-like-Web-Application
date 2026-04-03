@@ -1,0 +1,54 @@
+:root {
+  --insta-pink-light: #ffd6e7;
+  --insta-pink-medium: #ff9ec5;
+  --insta-pink-dark: #ff6b9d;
+  --insta-purple-light: #e6d4ff;
+  --insta-purple-dark: #b399ff;
+  --insta-blue-light: #d6f0ff;
+  --insta-blue-dark: #5bc2ff;
+
+  --bg-primary: #faf7ff;
+  --bg-secondary: #ffffff;
+  --bg-card: #ffffff;
+  --bg-input: #f5f3ff;
+  --bg-hover: #f8f7ff;
+
+  /* النصوص */
+  --text-primary: #2d2a4a;
+  --text-secondary: #7b7792;
+  --text-accent: #ff6b9d;
+  --text-light: #a5a1c1;
+
+  /* الحدود */
+  --border-light: #e9e6f2;
+  --border-medium: #d4d0e6;
+  --border-dark: #b8b4cf;
+
+  /* الأزرار */
+  --btn-primary: linear-gradient(135deg, #ff6b9d 0%, #b399ff 100%);
+  --btn-primary-hover: linear-gradient(135deg, #ff5a8d 0%, #9d85ff 100%);
+  --btn-secondary: #f5f3ff;
+  --btn-secondary-hover: #e9e6f2;
+  --btn-danger: #ff4757;
+
+  /* الظلال */
+  --shadow-soft: 0 4px 20px rgba(179, 153, 255, 0.08);
+  --shadow-medium: 0 8px 30px rgba(179, 153, 255, 0.12);
+  --shadow-large: 0 15px 40px rgba(179, 153, 255, 0.15);
+
+  /* التدرجات */
+  --gradient-primary: linear-gradient(135deg, #ff6b9d 0%, #b399ff 100%);
+  --gradient-secondary: linear-gradient(135deg, #5bc2ff 0%, #b399ff 100%);
+  --gradient-card: linear-gradient(135deg, #ffffff 0%, #faf7ff 100%);
+
+  /* نصف قطر الزوايا */
+  --radius-sm: 12px;
+  --radius-md: 20px;
+  --radius-lg: 30px;
+  --radius-full: 50px;
+
+  /* الحركات */
+  --transition-fast: 0.2s ease;
+  --transition-medium: 0.3s ease;
+  --transition-slow: 0.5s ease;
+}
